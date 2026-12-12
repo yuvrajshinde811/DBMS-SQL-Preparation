@@ -100,3 +100,6 @@ SELECT DISTINCT age FROM employees;
 
 -- DATA GROUPING
 -- GROUP BY
+SELECT department 
+FROM employees
+GROUP BY department;
