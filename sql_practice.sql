@@ -98,5 +98,5 @@ SELECT * FROM employees ORDER BY salary DESC;
 SELECT DISTINCT department FROM employees;
 SELECT DISTINCT age FROM employees;
 
-
-
+-- DATA GROUPING
+-- GROUP BY
