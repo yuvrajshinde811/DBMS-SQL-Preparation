@@ -99,7 +99,10 @@ SELECT DISTINCT department FROM employees;
 SELECT DISTINCT age FROM employees;
 
 -- DATA GROUPING
--- GROUP BY
-SELECT department 
+-- GROUP BY (aggregation function)
+SELECT department, COUNT(emp_name)
 FROM employees
 GROUP BY department;
+
+
+
