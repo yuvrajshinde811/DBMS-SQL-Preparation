@@ -100,9 +100,38 @@ SELECT DISTINCT age FROM employees;
 
 -- DATA GROUPING
 -- GROUP BY (aggregation function)
+-- COUNT()
 SELECT department, COUNT(emp_name)
 FROM employees
 GROUP BY department;
 
+-- AVG()
+SELECT department, AVG(salary) FROM employees
+GROUP BY department;
+
+-- MIN()
+SELECT department, MIN(salary) FROM employees
+GROUP BY department;
+
+-- MAX()
+SELECT department, MAX(salary) FROM employees
+GROUP BY department;
+
+-- SUM()
+SELECT department, SUM(salary) FROM employees
+GROUP BY department;
+
+-- GROUP BY HAVING (having is always works with group by )
+-- it used to filter the data with group by
+SELECT department, COUNT(department) FROM employees
+GROUP BY department
+HAVING COUNT(department) > 3;
+-- now in this first data will be grouped by and then it filter by having that how much employees are there 
+
+
+-- DDL
+-- Constraints
+-- PRIMARY KEY
+-- FOREIGN KEY
 
 
