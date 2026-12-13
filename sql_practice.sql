@@ -133,5 +133,6 @@ HAVING COUNT(department) > 3;
 -- Constraints
 -- PRIMARY KEY
 -- FOREIGN KEY
+-- UNIQUE
 
 
